@@ -1,3 +1,5 @@
+![English Path logo](logo.png)
+
 # ইংরেজি পথ — English Path
 
 বাংলাভাষীদের জন্য ইংরেজি শেখার Android অ্যাপ — একদম নতুন (A1) থেকে ধাপে ধাপে এগিয়ে যাওয়ার জন্য। Daily English ও Professional/Work English দুটোই, সহজ বাংলায় ব্যাখ্যাসহ।
