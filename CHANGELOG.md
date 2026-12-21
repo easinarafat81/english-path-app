@@ -1,5 +1,9 @@
 # Changelog — ইংরেজি পথ (English Path)
 
+## v3.6.0 — ২১ ডিসেম্বর ২০২৬
+- বড় data update — পথের প্রতিটি unit-এ ২০টি lesson (English ১৩ unit-এ ২৬০, সৌদি ৪ unit-এ ৮০)
+- বাস্তব শিক্ষকের ক্লাসের research অনুযায়ী বড় পূর্ণাঙ্গ lesson — এক বিষয়ের খুঁটিনাটি সবকিছু
+
 ## v3.5.1 — ২১ ডিসেম্বর ২০২৬
 - Stable version — গভীর audit করে অনেক bug ঠিক
 - Drive restore ঠিক — profile-সহ backup/restore, Drive ও offline
