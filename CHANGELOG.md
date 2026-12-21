@@ -1,5 +1,14 @@
 # Changelog — ইংরেজি পথ (English Path)
 
+## v3.5.0 — ২১ ডিসেম্বর ২০২৬
+- Update system স্থিতিশীল — download শেষে স্পষ্ট Install বোতাম
+- "আমি যা পারি" নতুন tick design
+- নতুন ফোনে stage জিজ্ঞেস + ছোট পরীক্ষা + auto-unlock
+- শিক্ষকের ধরনে lesson নতুন করে সাজানো, স্যার-স্টুডেন্ট সম্বোধন
+- ৫৪টি নতুন premium game (মোট ৭৭)
+- ৩০টি paid feature সব ফ্রি
+- Level কার্ডের লেখা overlap ঠিক, interface section ধরে গোছানো
+
 ## v3.4.1 — ২১ ডিসেম্বর ২০২৬
 - Update notification ঠিক — অ্যাপ খোলা ও resume-এ প্রতিবার check, নতুন version পেলেই dialog box
 
