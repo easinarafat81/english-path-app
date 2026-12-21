@@ -1,5 +1,10 @@
 # Changelog — ইংরেজি পথ (English Path)
 
+## v3.3.3 — ২১ ডিসেম্বর ২০২৬
+- পেজ বদলের overlap/ghosting ঠিক — লেখা আর দ্বিগুণ দেখাবে না
+- Back আচরণ ঠিক — আগের পাতায় ফেরে, শুধু আজ পেজ থেকে back-এ অ্যাপ বন্ধ
+- GitHub update ব্যবস্থা — নতুন version এলে notification, অ্যাপের ভেতরেই download ও install (browser ছাড়া), সেটিংসে যাচাই বোতাম
+
 ## v3.3.2 — ২১ ডিসেম্বর ২০২৬
 - Navigation bug ঠিক — tab/back-এ পেজ reload/reset নয়, অবস্থা মনে থাকে; Grammar tab চারটেই কাজ করে
 - আজ homepage ও সব পেজ গভীর audit করে professional সাজানো; ধূসর checkbox বাদ, custom icon
