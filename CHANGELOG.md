@@ -1,5 +1,16 @@
 # Changelog — ইংরেজি পথ (English Path)
 
+## v3.7.0 — ২১ ডিসেম্বর ২০২৬
+- Unit-এর বিষয়ের গভীরতা অনুযায়ী lesson সংখ্যা (কোনো লিমিট নয়): English মূল পথ ২৬০ → ৬৫১ lesson, সৌদি আরবি ৮০ → ১৭৭ lesson, মোট ৮২৮ lesson (নতুন ৪৮৮টি), প্রতিটি unit-এর সংখ্যা আলাদা
+- নতুন প্রতিটি lesson-এর প্রতিটি বাক্য সম্পাদনা-যাচাই ও coverage পুনঃঅডিট; পুরনো ৩৪০ lesson-এর ID ও progress অক্ষত
+- Back navigation গভীর অডিট (২১১ route) ও সম্পূর্ণ সমাধান: back মানে ঠিক আগের screen ও scroll, tab বদলে back-ইতিহাস নয়, loading/finish screen-এ আটকে যাওয়া বন্ধ
+- পথ পেজ ৬৫১ node-এও মসৃণ scroll; একই keystore, versionCode 5014, progress অক্ষত
+
+## v3.6.1 — ২১ ডিসেম্বর ২০২৬
+- সব ৩৪০ lesson-এর প্রতিটি বাক্য সম্পাদনা-যাচাই ও ভুল সংশোধন
+- পথ পেজের hang ও Settings flicker ঠিক, back navigation উন্নত
+- একই keystore, versionCode 5013, progress অক্ষত
+
 ## v3.6.0 — ২১ ডিসেম্বর ২০২৬
 - বড় data update — পথের প্রতিটি unit-এ ২০টি lesson (English ১৩ unit-এ ২৬০, সৌদি ৪ unit-এ ৮০)
 - বাস্তব শিক্ষকের ক্লাসের research অনুযায়ী বড় পূর্ণাঙ্গ lesson — এক বিষয়ের খুঁটিনাটি সবকিছু
