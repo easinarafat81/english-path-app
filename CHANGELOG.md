@@ -1,5 +1,12 @@
 # Changelog — ইংরেজি পথ (English Path)
 
+## v3.3.2 — ২১ ডিসেম্বর ২০২৬
+- Navigation bug ঠিক — tab/back-এ পেজ reload/reset নয়, অবস্থা মনে থাকে; Grammar tab চারটেই কাজ করে
+- আজ homepage ও সব পেজ গভীর audit করে professional সাজানো; ধূসর checkbox বাদ, custom icon
+- About পাতা যোগ — Developer পাতা, সেটিংস ও drawer থেকে খোলে
+- প্রথমবার ৫ ধাপের popup tips, সেটিংস থেকে আবার দেখা যায়
+- নতুন feature "বলা গভীরে" — ৬০/৪৫/৩০ fluency drill, বাংলা→English সেতু, উচ্চারণ drill, নিজের জীবনের বাক্য
+
 ## v3.3.1 — ২১ ডিসেম্বর ২০২৬
 - নিজস্ব design পরিচয় "পথের ছন্দ" — গভীর teal ও উষ্ণ ivory, নিজে আঁকা প্রায় ৪৫টি icon একই style-এ, emoji শুধু উদ্‌যাপনে
 - ডাটা ৩ স্তরে সাজানো — ওপরে ৩ কার্ড, কার্যকর পরামর্শ, বিস্তারিত group-এ ভাঁজ করা; milestone আকারে শব্দ; chart ঠিক
