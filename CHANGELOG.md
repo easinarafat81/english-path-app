@@ -1,5 +1,8 @@
 # Changelog — ইংরেজি পথ (English Path)
 
+## v3.4.1 — ২১ ডিসেম্বর ২০২৬
+- Update notification ঠিক — অ্যাপ খোলা ও resume-এ প্রতিবার check, নতুন version পেলেই dialog box
+
 ## v3.4.0 — ২১ ডিসেম্বর ২০২৬
 - প্রধান পরিচয়: অরিজিনাল শিক্ষকের ধরনে lesson — পথু স্যার প্রতিটি ধাপে সঙ্গে
 - সেরা ৭ feature: বলা যাচাই, ব্যক্তিগত মানিয়ে নেওয়া, tap-lookup, ক্যামেরা থেকে শব্দ, সাপ্তাহিক বলার মাপ, শোনার বাস্তবতা ও নম্বর drill, scenario ও interview coach
