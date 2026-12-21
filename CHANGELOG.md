@@ -1,5 +1,14 @@
 # Changelog — ইংরেজি পথ (English Path)
 
+## v3.5.1 — ২১ ডিসেম্বর ২০২৬
+- Stable version — গভীর audit করে অনেক bug ঠিক
+- Drive restore ঠিক — profile-সহ backup/restore, Drive ও offline
+- সারা অ্যাপে তুমি-রূপ, স্যার নাম ধরে সম্বোধন করেন
+- নিজস্ব পরিচয়ে সাজানো — feature জায়গামতো
+- প্রতিটি খেলায় ১০টি stage
+- লাইব্রেরি back ঠিক — যেখান থেকে গেছ সেখানেই ফেরা
+- সেটিংসে radius পরিবর্তন ও আরও settings
+
 ## v3.5.0 — ২১ ডিসেম্বর ২০২৬
 - Update system স্থিতিশীল — download শেষে স্পষ্ট Install বোতাম
 - "আমি যা পারি" নতুন tick design
